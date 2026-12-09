@@ -1,0 +1,64 @@
+Registros válidos etiquetados: 155 | Valores faltantes originales: 219
+Total de características tras preprocesamiento: 24
+[Iter 01/30] w=0.900 | Mejor Fitness: 0.8521 | Fitness Promedio: 0.8260 | Características (Mejor): 12/24
+[Iter 02/30] w=0.883 | Mejor Fitness: 0.8523 | Fitness Promedio: 0.8332 | Características (Mejor): 8/24
+[Iter 03/30] w=0.866 | Mejor Fitness: 0.8685 | Fitness Promedio: 0.8293 | Características (Mejor): 8/24
+[Iter 04/30] w=0.848 | Mejor Fitness: 0.8685 | Fitness Promedio: 0.8336 | Características (Mejor): 8/24
+[Iter 05/30] w=0.831 | Mejor Fitness: 0.8826 | Fitness Promedio: 0.8361 | Características (Mejor): 9/24
+[Iter 06/30] w=0.814 | Mejor Fitness: 0.8826 | Fitness Promedio: 0.8421 | Características (Mejor): 9/24
+[Iter 07/30] w=0.797 | Mejor Fitness: 0.8935 | Fitness Promedio: 0.8408 | Características (Mejor): 8/24
+[Iter 08/30] w=0.779 | Mejor Fitness: 0.8935 | Fitness Promedio: 0.8446 | Características (Mejor): 8/24
+[Iter 09/30] w=0.762 | Mejor Fitness: 0.8935 | Fitness Promedio: 0.8460 | Características (Mejor): 8/24
+[Iter 10/30] w=0.745 | Mejor Fitness: 0.8935 | Fitness Promedio: 0.8490 | Características (Mejor): 8/24
+[Iter 11/30] w=0.728 | Mejor Fitness: 0.8935 | Fitness Promedio: 0.8503 | Características (Mejor): 8/24
+[Iter 12/30] w=0.710 | Mejor Fitness: 0.8935 | Fitness Promedio: 0.8295 | Características (Mejor): 8/24
+[Iter 13/30] w=0.693 | Mejor Fitness: 0.8935 | Fitness Promedio: 0.8490 | Características (Mejor): 8/24
+[Iter 14/30] w=0.676 | Mejor Fitness: 0.8935 | Fitness Promedio: 0.8348 | Características (Mejor): 8/24
+[Iter 15/30] w=0.659 | Mejor Fitness: 0.8956 | Fitness Promedio: 0.8523 | Características (Mejor): 7/24
+[Iter 16/30] w=0.641 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8498 | Características (Mejor): 6/24
+[Iter 17/30] w=0.624 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8459 | Características (Mejor): 6/24
+[Iter 18/30] w=0.607 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8466 | Características (Mejor): 6/24
+[Iter 19/30] w=0.590 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8213 | Características (Mejor): 6/24
+[Iter 20/30] w=0.572 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8353 | Características (Mejor): 6/24
+[Iter 21/30] w=0.555 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8368 | Características (Mejor): 6/24
+[Iter 22/30] w=0.538 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8388 | Características (Mejor): 6/24
+[Iter 23/30] w=0.521 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8474 | Características (Mejor): 6/24
+[Iter 24/30] w=0.503 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8445 | Características (Mejor): 6/24
+[Iter 25/30] w=0.486 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8421 | Características (Mejor): 6/24
+[Iter 26/30] w=0.469 | Mejor Fitness: 0.8978 | Fitness Promedio: 0.8397 | Características (Mejor): 6/24
+Convergencia alcanzada tras 10 iteraciones sin mejora.
+
+=================================================================
+RESULTADOS: Modelo Optimizado con PSO
+=================================================================
+F1-macro Validación Cruzada (Train): 0.9103
+Test Accuracy:                       0.8710
+Test Precision (macro):              0.8708
+Test Recall (macro):                 0.8708
+Test F1-score (weighted):            0.8710
+Test F1-macro:                       0.8708
+Características seleccionadas:       6/24 (Reducción: 75.00%)
+Tiempo de ejecución:                 221.9410 s
+
+Matriz de Confusión (Test):
+[[13  2]
+ [ 2 14]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+    Insomnia     0.8667    0.8667    0.8667        15
+ Sleep Apnea     0.8750    0.8750    0.8750        16
+
+    accuracy                         0.8710        31
+   macro avg     0.8708    0.8708    0.8708        31
+weighted avg     0.8710    0.8710    0.8710        31
+
+
+Características seleccionadas por PSO:
+  - DiastolicPressure
+  - Gender_Female
+  - Gender_Male
+  - Occupation_Accountant
+  - Occupation_Software Engineer
+  - BMI Category_Obese

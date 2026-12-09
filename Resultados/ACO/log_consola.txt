@@ -1,0 +1,53 @@
+Registros válidos etiquetados: 155 | Valores faltantes originales: 219
+Total de características tras preprocesamiento: 24
+[Iter 01/30] Mejor Fitness: 0.8605 | Fitness Promedio: 0.8289 | Características (Mejor): 8/24
+[Iter 02/30] Mejor Fitness: 0.8625 | Fitness Promedio: 0.8391 | Características (Mejor): 7/24
+[Iter 03/30] Mejor Fitness: 0.8625 | Fitness Promedio: 0.8412 | Características (Mejor): 7/24
+[Iter 04/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8422 | Características (Mejor): 7/24
+[Iter 05/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8395 | Características (Mejor): 7/24
+[Iter 06/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8429 | Características (Mejor): 7/24
+[Iter 07/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8399 | Características (Mejor): 7/24
+[Iter 08/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8426 | Características (Mejor): 7/24
+[Iter 09/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8421 | Características (Mejor): 7/24
+[Iter 10/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8452 | Características (Mejor): 7/24
+[Iter 11/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8438 | Características (Mejor): 7/24
+[Iter 12/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8454 | Características (Mejor): 7/24
+[Iter 13/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8449 | Características (Mejor): 7/24
+[Iter 14/30] Mejor Fitness: 0.8705 | Fitness Promedio: 0.8464 | Características (Mejor): 7/24
+Convergencia alcanzada tras 10 iteraciones sin mejora.
+
+=================================================================
+RESULTADOS: Modelo Optimizado con ACO
+=================================================================
+F1-macro Validación Cruzada (Train): 0.8851
+Test Accuracy:                       0.8710
+Test Precision (macro):              0.8761
+Test Recall (macro):                 0.8729
+Test F1-score (weighted):            0.8707
+Test F1-macro:                       0.8708
+Características seleccionadas:       7/24 (Reducción: 70.83%)
+Tiempo de ejecución:                 85.8553 s
+
+Matriz de Confusión (Test):
+[[14  1]
+ [ 3 13]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+    Insomnia     0.8235    0.9333    0.8750        15
+ Sleep Apnea     0.9286    0.8125    0.8667        16
+
+    accuracy                         0.8710        31
+   macro avg     0.8761    0.8729    0.8708        31
+weighted avg     0.8777    0.8710    0.8707        31
+
+
+Características seleccionadas por ACO:
+  - Stress Level
+  - Heart Rate
+  - Daily Steps
+  - SystolicPressure
+  - DiastolicPressure
+  - Gender_Male
+  - Occupation_Nurse

@@ -1,0 +1,2 @@
+experimentName,cvF1MacroTrain,testAccuracy,testPrecisionMacro,testRecallMacro,testF1Weighted,testF1Macro,selectedFeaturesCount,totalFeaturesCount,featureReductionPct,executionTimeSec
+Modelo Optimizado con PSO,0.9103,0.871,0.8708,0.8708,0.871,0.8708,6,24,75.0,661.258

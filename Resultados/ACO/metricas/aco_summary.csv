@@ -1,0 +1,2 @@
+experimentName,cvF1MacroTrain,testAccuracy,testPrecisionMacro,testRecallMacro,testF1Weighted,testF1Macro,selectedFeaturesCount,totalFeaturesCount,featureReductionPct,executionTimeSec
+Modelo Optimizado con ACO,0.8851,0.871,0.8761,0.8729,0.8707,0.8708,7,24,70.83,248.5218

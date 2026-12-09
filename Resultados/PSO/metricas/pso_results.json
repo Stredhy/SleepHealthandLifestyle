@@ -1,0 +1,32 @@
+{
+    "experimentName": "Modelo Optimizado con PSO",
+    "cvF1MacroTrain": 0.9103,
+    "testAccuracy": 0.871,
+    "testPrecisionMacro": 0.8708,
+    "testRecallMacro": 0.8708,
+    "testF1Weighted": 0.871,
+    "testF1Macro": 0.8708,
+    "selectedFeaturesCount": 6,
+    "totalFeaturesCount": 24,
+    "featureReductionPct": 75.0,
+    "executionTimeSec": 661.258,
+    "confusionMatrix": [
+        [
+            13,
+            2
+        ],
+        [
+            2,
+            14
+        ]
+    ],
+    "classificationReport": "              precision    recall  f1-score   support\n\n    Insomnia     0.8667    0.8667    0.8667        15\n Sleep Apnea     0.8750    0.8750    0.8750        16\n\n    accuracy                         0.8710        31\n   macro avg     0.8708    0.8708    0.8708        31\nweighted avg     0.8710    0.8710    0.8710        31\n",
+    "selectedFeatureNames": [
+        "num__DiastolicPressure",
+        "cat__Gender_Female",
+        "cat__Gender_Male",
+        "cat__Occupation_Accountant",
+        "cat__Occupation_Software Engineer",
+        "cat__BMI Category_Obese"
+    ]
+}
